@@ -42,6 +42,7 @@ A curated list of awesome ESP8266/32 projects and code.
 - [ESP-Open-SDK](https://github.com/pfalcon/esp-open-sdk) - An open SDK for the ESP8266.
 - [ESPTool-ck](https://github.com/igrr/esptool-ck) - A CLI tool for flashing in the ESP8266.
 - [ESPTool-gui](https://github.com/Rodmg/esptool-gui) - A flashing GUI tool based on ESPTool-ck.
+- [Fluxon](https://github.com/Probal-Khanra/Fluxon) - Lightweight native embedded systems IDE for ESP32, STM32, Arduino, and MicroPython built with Rust and Tauri.
 - [LuaNode](https://github.com/Nicholas3388/LuaNode) - A lua-only SDK for 32/8266.
 - [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert) - A Wi-Fi firmware flasher ESP8266 that has been pre-loaded with Tuya firmware.
 - [NodeMCU Flasher](https://github.com/nodemcu/nodemcu-flasher) - The official flashing tool for the NodeMCU OS.
